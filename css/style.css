@@ -1,0 +1,21 @@
+/* General style rules */
+body {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  margin: 0px;
+}
+
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* CONTENEUR */
+.container {
+  width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
